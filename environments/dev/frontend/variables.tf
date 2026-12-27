@@ -8,6 +8,12 @@ variable "name" {
   description = "프론트엔드 인프라 리소스에 사용할 기본 이름입니다."
   type        = string
   default     = "frontend-dev"
+
+  # 이름이 달라지면 import로 등록한 버킷과 역할을 지우고 다시 만들게 된다.
+  validation {
+    condition     = var.name == "frontend-dev"
+    error_message = "import로 등록한 개발 리소스와 이름이 같아야 하므로 frontend-dev만 사용할 수 있습니다."
+  }
 }
 
 variable "tags" {
