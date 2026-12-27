@@ -5,3 +5,5 @@ tags = {
   managed_by  = "terraform"
   service     = "frontend"
 }
+domain             = "www.tomodoro.kr"
+certificate_domain = "tomodoro.kr"
