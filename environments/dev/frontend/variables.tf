@@ -42,7 +42,6 @@ variable "github_oidc_subjects" {
   description = "배포 역할을 사용할 수 있는 GitHub Actions 작업의 OIDC sub 값 목록"
   type        = list(string)
   default = [
-    "repo:tomo-project@330337360/frontend@1374142890:ref:refs/heads/develop",
     "repo:tomo-project@330337360/frontend@1374142890:environment:development",
   ]
 }
